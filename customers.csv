@@ -1,0 +1,7 @@
+CustomerID,Name,Age,City,Sales
+1,John,25,New York,500
+2,Alice,30,Chicago,700
+3,Bob,,Houston,600
+4,John,25,New York,500
+5,Emma,28,,800
+6,David,35,Chicago,900
